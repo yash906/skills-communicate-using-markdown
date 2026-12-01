@@ -1,6 +1,4 @@
-<h1> # Daily Learning </h1>
-<h2>
-  ## Morning Planning
+# Daily Learning
+## Morning Planning
   
-  ## Review
-</h2>
+## Review
